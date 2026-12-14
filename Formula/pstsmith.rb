@@ -1,28 +1,28 @@
 class Pstsmith < Formula
   desc "Convert EML, MBOX and Maildir mail to Outlook PST files, without Outlook"
   homepage "https://github.com/baozdemir/pstsmith"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-aarch64-apple-darwin.tar.gz"
-      sha256 "5c6e1404fd61d71d196620fd3dce90a4172f4efe700f4e88150a0d2a6ac6855d"
+      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.1/pstsmith-aarch64-apple-darwin.tar.gz"
+      sha256 "7b29b5bab228b07b5161cdc9ef7341f797e250173ef9d2d61fe10b6fc24a6f63"
     end
     on_intel do
-      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-apple-darwin.tar.gz"
-      sha256 "e4d04547ff0922debe46c1a88dab9f8766bad4aff48013c31816aef3abfe479e"
+      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.1/pstsmith-x86_64-apple-darwin.tar.gz"
+      sha256 "bb8ee2b3aee43c5a1e01d781e18ac900c7fc152fddce6efe1406a2e363dcdc28"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e39334c5f59e6904ca3204cc21f890795ed0337a7c3c333888b922f011363050"
+      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.1/pstsmith-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "36040963bec922821605926f9bf883874df30755385b6b9b194287a4429ca3e2"
     end
     on_intel do
-      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4a23b73528bb33bacbd06d914fc1d3a65301712c4af65b89222107b07fe5f090"
+      url "https://github.com/baozdemir/pstsmith/releases/download/v0.1.1/pstsmith-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7b1d393c87ba69cae33773490deeecd4a6aae1d43cfc54f0fb82ea48107ccdbf"
     end
   end
 
